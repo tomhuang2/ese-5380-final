@@ -1,0 +1,21 @@
+Synthetic data audit - development seeds 0..29 (30 seeds), conditions ('abrupt', 'gradual', 'none')
+Generator: AR(1) phi=0.7, sigma=1.0; 2000 hourly observations per series; 0-based hour index 0..1999
+Temporal unit: one abstract hour; no calendar time, time zone, aggregation or release delay exists in the simulation
+  (assumption: y[t] is available at the end of hour t; this idealises real data).
+
+[abrupt] series shape (30, 2000); NaN count 0; index unique & increasing: True (implicit array index); duplicates: 0
+  first hour with mu != 0: 1200; mu[1199]=0.00 mu[1200]=2.00 mu[1399]=2.00 mu[1400]=2.00
+  mean/SD of y, hours 0-1199: -0.030 / 1.406;  hours 1400-1999: +2.022 / 1.389  (stationary SD of the AR(1) = 1.400)
+  lag-1 autocorrelation, hours 0-1199 (pooled): 0.703
+[gradual] series shape (30, 2000); NaN count 0; index unique & increasing: True (implicit array index); duplicates: 0
+  first hour with mu != 0: 1200; mu[1199]=0.00 mu[1200]=0.01 mu[1399]=2.00 mu[1400]=2.00
+  mean/SD of y, hours 0-1199: -0.030 / 1.406;  hours 1400-1999: +2.022 / 1.389  (stationary SD of the AR(1) = 1.400)
+  lag-1 autocorrelation, hours 0-1199 (pooled): 0.703
+[none] series shape (30, 2000); NaN count 0; index unique & increasing: True (implicit array index); duplicates: 0
+  first hour with mu != 0: None; mu[1199]=0.00 mu[1200]=0.00 mu[1399]=0.00 mu[1400]=0.00
+  mean/SD of y, hours 0-1199: -0.030 / 1.406;  hours 1400-1999: +0.022 / 1.389  (stationary SD of the AR(1) = 1.400)
+  lag-1 autocorrelation, hours 0-1199 (pooled): 0.703
+
+Pre-change observations identical across conditions (common random numbers): True
+Total observations generated: 180000; scored one-step forecasts per policy: 90000
+This audit covers development seeds only. Final seeds 1000..1049: generated once for the final evaluation (results/final; design fixed beforehand in results/FROZEN_DESIGN.md).

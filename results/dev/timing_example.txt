@@ -1,0 +1,13 @@
+Hand-checked timing example (seed 0, condition abrupt, 0-based hours)
+Forecast origin: end of hour t = 1199, after observing y[1199] = -0.8148
+Target: y[1200] = -1.2972 (realised one hour later; true mean mu[1200] = 2.00, mu[1199] = 0.00)
+Features available at the origin:
+  lag  1: y[1199] = -0.8148
+  lag  2: y[1198] = +0.5122
+  lag  3: y[1197] = +0.3501
+  lag 24: y[1176] = -0.7466
+Check: features_at_origin == lagged_design row 1200: True
+Shared initial model (fit on targets 800..999, alpha=0.01): intercept -0.1455, coef lag1 +0.7687, coef lag2 -0.0179, coef lag3 -0.0546, coef lag24 -0.0143
+Forecast issued at hour 1199 for y[1200]: -0.7895; scored after y[1200] is observed: residual e[1200] = y[1200] - forecast = -0.5077
+Latest observation index used: 1199 (= origin); earliest: 1176
+If a refit happened at hour 1199: training targets 1000..1199 (200 rows); newest observation entering any feature = y[1198]; newest target = y[1199]; y[1200] is NOT available (array cut at length 1200).

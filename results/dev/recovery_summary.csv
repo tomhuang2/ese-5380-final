@@ -1,0 +1,15 @@
+condition,policy,factor,primary,n_seeds,n_censored,median_hours,ci_low,ci_high,threshold
+abrupt,frozen,1.1,True,30,8,291.0,152.0,363.0,0.8782567022804543
+abrupt,periodic,1.1,True,30,0,140.0,117.0,165.0,0.8782567022804543
+abrupt,cusum,1.1,True,30,0,81.0,64.0,114.0,0.8782567022804543
+abrupt,ss_frozen,1.1,True,30,0,118.0,94.0,179.0,0.8782567022804543
+abrupt,ss_periodic,1.1,True,30,0,109.0,76.0,132.0,0.8782567022804543
+abrupt,ss_cusum,1.1,True,30,0,62.0,50.0,83.0,0.8782567022804543
+abrupt,persistence,1.1,True,30,0,83.0,59.0,147.0,0.8782567022804543
+abrupt,frozen,1.2,False,30,1,100.0,50.0,156.0,0.9580982206695864
+abrupt,periodic,1.2,False,30,0,111.0,75.0,130.0,0.9580982206695864
+abrupt,cusum,1.2,False,30,0,49.0,49.0,55.0,0.9580982206695864
+abrupt,ss_frozen,1.2,False,30,0,81.0,49.0,114.0,0.9580982206695864
+abrupt,ss_periodic,1.2,False,30,0,52.0,49.0,62.0,0.9580982206695864
+abrupt,ss_cusum,1.2,False,30,0,49.0,49.0,49.0,0.9580982206695864
+abrupt,persistence,1.2,False,30,0,49.0,49.0,50.0,0.9580982206695864

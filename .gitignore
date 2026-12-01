@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# Raw UCI Air Quality data is not redistributed: run scripts/download_air_quality.py
+data/raw/
